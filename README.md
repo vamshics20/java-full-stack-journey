@@ -138,6 +138,25 @@ Code is organised by week: `week-01/`, `week-02/`, … Each file is one day's pr
 - A missing break caused fall-through in MonthDays (it printed INVALID MONTH too). Fixed by adding break.
 - 'E' and 'e' are different chars in Java.
 - Code that must always run (sc.close) goes outside the switch.
+- ### Day 11 – Logic Day (Practice)
+
+**Programs**
+| Program | Logic skill |
+|---|---|
+| Largest4.java | champion method: `largest = a`, then each number challenges `largest` |
+| Smallest4.java | champion method with `<` |
+| ProfitLoss.java | 3 cases (profit / loss / none), positive loss, % with `(double)` |
+| IncomeTax.java | slab tax: fixed part + extra part, upper-limit checks, `long` |
+| DayAfterN.java | `% 7` cycle, then `0 → 7` fix, switch for the day name |
+| TimeDifference.java | convert to one unit (minutes), subtract, then `/` and `%` back |
+
+**Key lessons**
+- Champion method: compare every new value with the current best, not with its neighbour.
+- Test with the answer in different positions (first, middle, last).
+- Slab problems: subtract the starting point of the slab you are in.
+- Use upper limits in else-if chains so values don't fall into the wrong slab.
+- `%` gives the same number if it is smaller than the divisor (3 % 7 = 3).
+- Hard time/unit problems: convert everything into one unit first.
 **Code:** [`week-01/`](week-01/)
 
 ---
