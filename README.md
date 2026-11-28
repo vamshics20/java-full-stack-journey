@@ -1,6 +1,6 @@
 # ☕ Java Full Stack Journey
 
-My daily learning log on the way to becoming a **Java Full Stack Developer with AI** — from Core Java to deployed full stack and AI apps.
+My daily learning log on the way to becoming a **Java Full Stack Developer with AI**, from Core Java to deployed full stack and AI apps.
 
 **Started:** 15 Nov 2026 · **Target:** job-ready by May 2027
 
@@ -17,147 +17,179 @@ My daily learning log on the way to becoming a **Java Full Stack Developer with 
 
 ## 📁 Structure
 
-Code is organised by week: `week-01/`, `week-02/`, … Each file is one day's practice.
+Code is organised by week. Each file is one practice program.
+
+| Folder | Dates | Contents |
+|---|---|---|
+| `week-01/` | 15 – 22 Nov 2026 | Days 1–6: first programs, variables, operators, casting, Scanner |
+| `week-02/` | 23 – 28 Nov 2026 | Days 7–11: if/else, nested if, ternary, switch, logic practice, Mini Project 1 |
 
 ## 📝 Progress log
 
 | Week | Dates | What I learned |
 |---|---|---|
-| 1 | 15 – 21 Nov 2026 | Day 1: how Java works (JDK, JRE, JVM, javac, bytecode), setup, first programs · Day 2: variables and the 8 primitive data types · Day 3: arithmetic operators |
+| 1 | 15 – 22 Nov 2026 | How Java works, variables and data types, all operators, type casting, Scanner input |
+| 2 | 23 – 28 Nov 2026 | if / else-if, nested if, ternary, switch, logic building, Mini Project 1 (Smart Utility App) |
 
-### Day 1 — 15 Nov 2026
+---
+
+## Week 1
+
+### Day 1 — 15 Nov 2026: How Java works
 
 **Learned**
-- What a program is, and how Java runs: `.java` source → `javac` compiler → `.class` bytecode → JVM → output
+- How Java runs: `.java` source → `javac` compiler → `.class` bytecode → JVM → output
 - JDK vs JRE vs JVM (the JDK contains the JRE; the JRE contains the JVM plus the standard libraries)
-- Structure of a Java program: class, the `main` method (`public static void main(String[] args)`), statements
+- Structure of a Java program: class, `public static void main(String[] args)`, statements
 - Installed JDK 25 and IntelliJ IDEA on macOS (Apple Silicon)
 
 **Practised**
-- Compiled and ran programs from the Terminal with `javac` and `java`, and in IntelliJ
-- Wrote programs with `System.out.println` and `System.out.print` (`Hello`, `Vamshi`, `ProfileCard`)
+- Compiled and ran programs from the Terminal (`javac`, `java`) and in IntelliJ
+- `System.out.println` vs `System.out.print`
 - Read and fixed compiler errors: `';' expected`, `cannot find symbol`, `unclosed string literal`
 
-### Day 2 — 18 Nov 2026
+**Programs:** Hello, Vamshi, ProfileCard
+
+### Day 2 — 18 Nov 2026: Variables and data types
 
 **Learned**
-- Variables: declaring (`int age = 24;`), using, and reassigning a value (`age = 25;`)
-- Java runs top to bottom, so a variable's value depends on where it is read
-- The 8 primitive types: `byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`; `String` is a class, not a primitive
-- Literal rules: `char` uses single quotes, `String` double quotes, `long` needs `L`, `float` needs `f`
-- Primitives (`long`, `float`) vs wrapper classes (`Long`, `Float`); camelCase naming; `float` vs `double` precision
+- Declaring, using and reassigning variables; code runs top to bottom
+- The 8 primitive types: byte, short, int, long, float, double, char, boolean; `String` is a class
+- Literal rules: char uses single quotes, String double quotes, long needs `L`, float needs `f`
+- camelCase naming; float vs double precision
 
-**Practised**
-- `Box.java`: printing a variable vs a text literal, reassigning values
-- `Mydetails.java`: one variable of each common type, joined into output with `+`
-- Broke code on purpose and read the errors: `integer number too large`, `incompatible types: String cannot be converted to int`, `incompatible types: String cannot be converted to char`
+**Programs:** Box, Mydetails
 
-### Day 3 — 19 Nov 2026
+### Day 3 — 19 Nov 2026: Arithmetic operators
 
 **Learned**
-- Arithmetic operators: `+ - * / %`
-- Integer division: `int / int` drops the decimal part (`17 / 5` is `3`); use a `double` to keep decimals
-- `%` gives the remainder: even/odd check with `n % 2 == 0`; `n % 10` is the last digit, `n / 10` removes it
-- Order of operations: `* / %` before `+ -`; brackets first
-- `+` after text joins instead of adding (`"Total: " + 4 + 6` prints `Total: 46`)
-- Doubles can't store every decimal exactly (`1.2999999999999998`), so never compare doubles with `==`
+- `+ - * / %`; integer division drops decimals (17 / 5 = 3)
+- `%` gives the remainder: even/odd with `n % 2 == 0`, `n % 10` = last digit, `n / 10` removes it
+- `+` after text joins instead of adding (`"Total: " + 4 + 6` → `Total: 46`)
+- Doubles can't store every decimal exactly, so never compare doubles with `==`
 
-**Practised**
-- `Calculator.java`: every operator with `int` and `double` values, predicted before running
-- `EvenOdd.java`: printing `n % 2 == 0` as `true`/`false`
+**Programs:** Calculator, EvenOdd
 
+### Day 4 — 20 Nov 2026: Comparison, logical, ++/-- and shorthand
 
-### Day 4 – Comparison, logical, ++/-- and shorthand (20 Nov)
 - `==` vs `.equals()`, `&&` `||` `!`, short-circuit evaluation
-- Pre vs post increment (locked-box method), `+=` `-=` `*=` `/=` `%=`
-- Programs: Operators, Increment, Eligibility, Counter, ATM, Marks, DaySplit, ComparisonOperators, LogicalOperators
+- Pre vs post increment (locked-box method), `+= -= *= /= %=`
+- **Programs:** Operators, Eligibility, Counter, ATM, Marks, MarksTotal, DaySplit, ComparisonOperators, LogicalOperators
 
-### Day 5 – Type casting (21 Nov)
+### Day 5 — 21 Nov 2026: Type casting
+
 - Widening (automatic) vs narrowing (manual `(type)`), char ↔ int codes
 - Fixing integer division with `(double) a / b`
-- Program: CastPractice
+- **Programs:** CastPractice, Digits, DigitBreak, Even, Rectangle, SimpleInterest, TempConvert, TimeConvert
 
-### Sunday revision (22 Nov)
-- Full Days 1–5 revision: 80+ predict-the-output questions, logic drills
+### Sunday revision — 22 Nov 2026
+
+- Full Days 1–5 revision: 80+ predict-the-output questions and logic drills
 - Story → table → code method for word problems
 
-### Day 6 – User input with Scanner (22 Nov 2026)
+### Day 6 — 22 Nov 2026: User input with Scanner
+
 - `import java.util.Scanner;` and `new Scanner(System.in)`
 - `nextInt()`, `nextDouble()`, `next()`, `nextLine()`, `nextBoolean()`, `next().charAt(0)`
 - The `nextLine()` trap after reading numbers, and how to avoid it
 - `print` for prompts, `println` for results
-- Programs: `Hey`, `BioData`
- ### Day 7 – if / else / else-if (23 Nov 2026)
+- **Programs:** Hey, BioData
+
+---
+
+## Week 2
+
+### Day 7 — 23 Nov 2026: if / else / else-if
+
 - `if` runs a block only when the condition is true; `if-else` picks one of two
-- `else if` chains: checked top to bottom, only the first true block runs — strictest condition first
-- Common traps: `;` right after `if (...)`, `=` vs `==`, Strings need `.equals()`
-- Code placement: a line for one branch goes inside its `{ }`; a line for everyone goes after the closing `}`
-- Testing both branches and boundary values (0, 100, 90, 75, 50)
-- Programs: `IfDemo`, `VoteCheck`, `EvenOdd2`, `Grade`
-  ### Day 8 – Nested if, Ternary Operator, Leap Year
+- else-if chains run top to bottom and only the first true block runs, so the strictest condition goes first
+- Traps: `;` right after `if (...)`, `=` vs `==`, Strings need `.equals()`
+- Code for one branch goes inside its `{ }`; code for everyone goes after the closing `}`
+- Test both branches and boundary values (0, 100, 90, 75, 50)
+- **Programs:** If, VoteCheck, EvenOdd2, Grade, ShopBill, NumberCheck
 
-**What I learned**
-- **Nested if**: an if inside another if. The inner check runs only when the outer check is true.
-- **Largest of 3 numbers**: solved two ways, with nested if and with `&&` + else-if.
-- **Ternary operator**: a one-line if/else that returns a value.
-  `String result = (num % 2 == 0) ? "EVEN" : "ODD";`
-- **Leap year rule**: divisible by 4 and not by 100, or divisible by 400.
-  `(year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)`
+### Day 8 — 24 Nov 2026: Nested if, ternary operator, leap year
 
-**Programs**
+- Nested if: the inner check runs only when the outer check is true
+- Ternary: `String result = (num % 2 == 0) ? "EVEN" : "ODD";`
+- Leap year: `(year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)`
+
 | Program | Concept |
 |---|---|
 | Largest3.java | `&&` with if / else-if / else |
 | LeapYear.java | combined conditions with `&&` and `\|\|` |
 | LeapYearBonus.java | leap year check in one ternary line |
 
-**Key lessons**
-- One answer needs one chain (if → else if → else), not separate ifs.
-- The value being tested goes on the left of both comparisons: `a >= b && a >= c`.
-- Ternary is best for short conditions; use if/else when the condition is long.
-- Always test edge cases (1900 and 2000 for leap year).
-### Day 9 – switch Statement
+**Key lessons:** one answer needs one chain (not separate ifs); always test edge cases (1900 and 2000).
 
-**What I learned**
-- **switch** compares one variable with exact values and jumps to the matching case.
-- **break** stops the switch. Without it, code falls through into the next cases.
-- **default** runs when no case matches (like the last else).
-- **Grouped cases** share one block: `case 1, 3, 5, 7, 8, 10, 12:`
-- An **if/else can go inside a case** (divide-by-zero check, leap year check).
-- switch works only with exact values (int, char, String), not ranges like `>=`.
+### Day 9 — 25 Nov 2026: switch statement
 
-**Programs**
+- switch compares one variable with exact values and jumps to the matching case
+- `break` stops the switch; without it, code falls through into the next cases
+- `default` runs when no case matches; grouped cases share one block
+- switch works only with exact values (int, char, String), not ranges like `>=`
+
 | Program | Concept |
 |---|---|
-| WeekDays.java | basic switch with default |
+| Weekdays.java | basic switch with default |
 | SwitchCalculator.java | switch on char + if/else inside a case |
 | VowelCheck.java | grouped char cases (small and capital letters) |
 | MonthDays.java | grouped cases + leap year check inside case 2 |
 
-**Key lessons**
-- A missing break caused fall-through in MonthDays (it printed INVALID MONTH too). Fixed by adding break.
-- 'E' and 'e' are different chars in Java.
-- Code that must always run (sc.close) goes outside the switch.
-- ### Day 11 – Logic Day (Practice)
+**Key lessons:** a missing `break` caused fall-through in MonthDays; `'E'` and `'e'` are different chars; `sc.close()` goes outside the switch.
 
-**Programs**
+### Day 10 — 26 Nov 2026: Logic practice
+
+| Program | Logic skill |
+|---|---|
+| CinemaTicket.java | boundaries: "under 5" → `< 5`, "60+" → `>= 60` |
+| BankIntrest.java | slab rate + senior bonus as a separate if |
+| BusTicket1.java | minimum fare checked last ("limits last") |
+| LibraryFee1.java | two-rate late fee: first 5 days + extra days |
+| Quadrant.java | strictest condition first (ORIGIN), then axes, then quadrants |
+| CharType.java | char ranges: `ch >= 'A' && ch <= 'Z'` |
+| MiddleNumber.java | "between" checks for every possible order |
+
+**Key lessons**
+- Translate English to Java carefully: under = `<`, at least = `>=`
+- In an else-if chain, don't repeat earlier checks (it creates gaps)
+- Two different questions need two separate ifs
+- Solve by hand first, then compare the output with the hand-solved table
+
+### Day 11 — 27 Nov 2026: Mini Project 1 – Smart Utility App
+
+A console menu app that combines everything from Days 1–10. → `week-02/SmartCalculatorApp.java`
+
+| Option | Feature | Concepts |
+|---|---|---|
+| 1 | Calculator | if/else-if, divide-by-zero check (nested if) |
+| 2 | Grade Checker | invalid-input check, grade ranges (strictest first) |
+| 3 | Leap Year Checker | `(... && ...) \|\| (...)` |
+| 4 | Even or Odd | ternary operator |
+| 5 | Triangle Type | validity check, then equilateral / isosceles / scalene |
+
+Also practised: **TriangleType.java**, **ElectricitySlab.java** (slab-wise bill).
+
+**Learned:** build the skeleton first (menu + switch), then add one feature at a time; one Scanner for the whole program; `break` at the end of each case; `sc.close()` outside the switch.
+
+### Weekend logic day — 28 Nov 2026
+
 | Program | Logic skill |
 |---|---|
 | Largest4.java | champion method: `largest = a`, then each number challenges `largest` |
 | Smallest4.java | champion method with `<` |
 | ProfitLoss.java | 3 cases (profit / loss / none), positive loss, % with `(double)` |
 | IncomeTax.java | slab tax: fixed part + extra part, upper-limit checks, `long` |
-| DayAfterN.java | `% 7` cycle, then `0 → 7` fix, switch for the day name |
+| DayAfterN.java | `% 7` cycle, then 0 → 7 fix, switch for the day name |
 | TimeDifference.java | convert to one unit (minutes), subtract, then `/` and `%` back |
 
 **Key lessons**
-- Champion method: compare every new value with the current best, not with its neighbour.
-- Test with the answer in different positions (first, middle, last).
-- Slab problems: subtract the starting point of the slab you are in.
-- Use upper limits in else-if chains so values don't fall into the wrong slab.
-- `%` gives the same number if it is smaller than the divisor (3 % 7 = 3).
-- Hard time/unit problems: convert everything into one unit first.
-**Code:** [`week-01/`](week-01/)
+- Champion method: compare every new value with the current best, not with its neighbour
+- Test with the answer in different positions (first, middle, last)
+- Slab problems: subtract the starting point of the slab you are in
+- `%` gives the same number if it is smaller than the divisor (3 % 7 = 3)
+- Hard time/unit problems: convert everything into one unit first
 
 ---
-📫 [LinkedIn](https://www.linkedin.com/in/lankala-vamshi-yadav) · [GitHub](https://github.com/vamshics20)
+
+📫 [GitHub](https://github.com/vamshics20)
