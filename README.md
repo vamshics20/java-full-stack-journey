@@ -8,8 +8,8 @@ My daily learning log on the way to becoming a **Java Full Stack Developer with 
 
 | Phase | Dates | Topics | Status |
 |---|---|---|---|
-| 1 | 15 Nov – 17 Dec 2026 | Core Java basics: operators, input, conditions, loops, methods, arrays, Strings, Git | 🟢 In progress |
-| 2 | 18 Dec 2026 – 21 Jan 2027 | OOP, exceptions, collections, lambdas, streams | ⚪ Upcoming |
+| 1 | 15 Nov – 18 Dec 2026 | Core Java basics: operators, input, conditions, loops, methods, arrays, Strings, Git | 🟢 In progress |
+| 2 | 19 Dec 2026 – 21 Jan 2027 | OOP, exceptions, collections, lambdas, streams | ⚪ Upcoming |
 | 3 | 22 Jan – 22 Feb 2027 | SQL (MySQL), JDBC, Maven, Git, DSA fundamentals | ⚪ Upcoming |
 | 4 | 23 Feb – 22 Mar 2027 | Spring Boot, REST APIs, Spring Data JPA, JWT security, testing | ⚪ Upcoming |
 | 5 | 23 Mar – 20 Apr 2027 | HTML, CSS, JavaScript, React, deployment, Docker | ⚪ Upcoming |
@@ -23,6 +23,7 @@ Code is organised by week. Each file is one practice program.
 |---|---|---|
 | `week-01/` | 15 – 22 Nov 2026 | Days 1–6: first programs, variables, operators, casting, Scanner |
 | `week-02/` | 23 – 28 Nov 2026 | Days 7–11: if/else, nested if, ternary, switch, logic practice, Mini Project 1 |
+| `week-03/` | 30 Nov 2026 – | Day 12+: for loop, loop patterns, loop + if |
 
 ## 📝 Progress log
 
@@ -30,6 +31,7 @@ Code is organised by week. Each file is one practice program.
 |---|---|---|
 | 1 | 15 – 22 Nov 2026 | How Java works, variables and data types, all operators, type casting, Scanner input |
 | 2 | 23 – 28 Nov 2026 | if / else-if, nested if, ternary, switch, logic building, Mini Project 1 (Smart Utility App) |
+| 3 | 30 Nov 2026 – | for loop, tracing, print / sum / count patterns, loop + if (in progress; 1–3 Dec = internal exams, Java revision only) |
 
 ---
 
@@ -106,7 +108,7 @@ Code is organised by week. Each file is one practice program.
 - Traps: `;` right after `if (...)`, `=` vs `==`, Strings need `.equals()`
 - Code for one branch goes inside its `{ }`; code for everyone goes after the closing `}`
 - Test both branches and boundary values (0, 100, 90, 75, 50)
-- **Programs:** If, VoteCheck, EvenOdd2, Grade, ShopBill, NumberCheck
+- **Programs:** If, VoteCheck, EvenOdd2, Grade, ShopBill, NumberCheck, Ticket, Bonus, ElectricityBill
 
 ### Day 8 — 24 Nov 2026: Nested if, ternary operator, leap year
 
@@ -119,6 +121,7 @@ Code is organised by week. Each file is one practice program.
 | Largest3.java | `&&` with if / else-if / else |
 | LeapYear.java | combined conditions with `&&` and `\|\|` |
 | LeapYearBonus.java | leap year check in one ternary line |
+| StudentReport.java | grade from average + PASS/FAIL with a ternary and `\|\|` |
 
 **Key lessons:** one answer needs one chain (not separate ifs); always test edge cases (1900 and 2000).
 
@@ -135,6 +138,8 @@ Code is organised by week. Each file is one practice program.
 | SwitchCalculator.java | switch on char + if/else inside a case |
 | VowelCheck.java | grouped char cases (small and capital letters) |
 | MonthDays.java | grouped cases + leap year check inside case 2 |
+
+Also practised: **MobleRecharge.java**, **LibraryFee.java** (slab-style logic warm-ups).
 
 **Key lessons:** a missing `break` caused fall-through in MonthDays; `'E'` and `'e'` are different chars; `sc.close()` goes outside the switch.
 
@@ -189,6 +194,44 @@ Also practised: **TriangleType.java**, **ElectricitySlab.java** (slab-wise bill)
 - Slab problems: subtract the starting point of the slab you are in
 - `%` gives the same number if it is smaller than the divisor (3 % 7 = 3)
 - Hard time/unit problems: convert everything into one unit first
+
+---
+
+## Week 3
+
+### Day 12 — 30 Nov 2026: for loop
+
+**Learned**
+- Shape: `for (start; condition; update) { body }`
+- Order: start runs **once** → then check → body → update → check again… until the check is false
+- The first round uses the start value, because the update comes after the body
+- A value is printed only if it passes the check first (the "extra" last value is never printed)
+- Three zones: **before** the loop (runs once), **inside** (every round), **after** (once)
+
+**Three loop patterns**
+
+| Pattern | Before the loop | Inside the loop | After the loop |
+|---|---|---|---|
+| Print | — | `System.out.println(i)` | — |
+| Sum | `int sum = 0;` | `sum = sum + i;` | print `sum` |
+| Count | `int count = 0;` | `count = count + 1;` | print `count` |
+
+**Loop + if (the gate):** the loop brings numbers one by one; the `if` inside checks each one. The gate checks `i` (it changes every round), and `n` only sets where the loop stops.
+
+| Program | Concept |
+|---|---|
+| PrintN.java | print 1 to N (user input in the condition) |
+| Table.java | multiplication table with `+` text joining |
+| SumN.java | sum pattern: 1 + 2 + … + N |
+| EvenSum.java | sum + gate (`i % 2 == 0`) |
+| CountDiv3.java | count pattern + gate (`i % 3 == 0`) |
+| FizzCheck.java | gate with `&&`: divisible by both 3 and 5 |
+| ReverseClass.java | counting down (`i--`) + odd gate (`i % 2 != 0`) |
+
+**Key lessons**
+- Before coding, ask: many lines or one answer? Do I need a box (sum/count) or not? Which numbers pass the gate?
+- Trace on paper (i | check | output) before running
+- A char in a calculation becomes its code (`'*'` = 42), so join text with Strings like `" x "`
 
 ---
 
