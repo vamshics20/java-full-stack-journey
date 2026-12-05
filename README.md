@@ -139,7 +139,7 @@ Code is organised by week. Each file is one practice program.
 | VowelCheck.java | grouped char cases (small and capital letters) |
 | MonthDays.java | grouped cases + leap year check inside case 2 |
 
-Also practised: **MobleRecharge.java**, **LibraryFee.java** (slab-style logic warm-ups).
+Also practised: **MobileRecharge.java**, **LibraryFee.java** (slab-style logic warm-ups).
 
 **Key lessons:** a missing `break` caused fall-through in MonthDays; `'E'` and `'e'` are different chars; `sc.close()` goes outside the switch.
 
@@ -148,7 +148,7 @@ Also practised: **MobleRecharge.java**, **LibraryFee.java** (slab-style logic wa
 | Program | Logic skill |
 |---|---|
 | CinemaTicket.java | boundaries: "under 5" → `< 5`, "60+" → `>= 60` |
-| BankIntrest.java | slab rate + senior bonus as a separate if |
+| BankInterest.java | slab rate + senior bonus as a separate if |
 | BusTicket1.java | minimum fare checked last ("limits last") |
 | LibraryFee1.java | two-rate late fee: first 5 days + extra days |
 | Quadrant.java | strictest condition first (ORIGIN), then axes, then quadrants |
